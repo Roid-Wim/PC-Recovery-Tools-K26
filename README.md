@@ -1,4 +1,4 @@
-# YellowBerry Project K26 (Windows Recovery Tools Remapped)
+# Yellowberry PRT K26
 
 <img width="1490" height="767" alt="Screenshot 2026-10-23 234755" src="https://github.com/user-attachments/assets/974332aa-0028-4d5e-b605-67bece01ed6f" />
 This Project is Written Using BATCH 
